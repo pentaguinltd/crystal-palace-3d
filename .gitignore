@@ -8,9 +8,9 @@ dist-ssr/
 # Local screenshots & test artifacts
 shots/
 
-# Working reference renders/crops used while tracing the PDF (the files the
-# app actually serves live in public/reference/)
-reference/
+# Working reference renders/crops used while tracing the PDF (root folder only —
+# public/reference/, which the app actually serves, is committed)
+/reference/
 
 # Logs & local env
 *.log
