@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Build output (rebuilt by CI when deploying)
+dist/
+dist-ssr/
+
+# Local screenshots & test artifacts
+shots/
+
+# Working reference renders/crops used while tracing the PDF (the files the
+# app actually serves live in public/reference/)
+reference/
+
+# Logs & local env
+*.log
+npm-debug.log*
+.env
+.env.local
+.env.*.local
+
+# Editor / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.local
